@@ -16,10 +16,11 @@ The two decorative illustrations were selected from the approved local template.
 - `illustrations/banana-rainforest-foliage.webp` ← `szablon/assets/illustrations/banana-rainforest-foliage.png` (WebP optimized copy)
 - `illustrations/sumatra-golden-valley.webp` ← `szablon/assets/illustrations/sumatra-golden-valley.png` (WebP optimized copy)
 
-The menu data is copied from `szablon/prototype/source-data.json`; `szablon/` remains outside the application bundle and repository tracking.
+The menu data is copied from `szablon/prototype/source-data.json`; `szablon/` remains in the repository as an unused design reference (per `AGENTS.md`) and is never imported at runtime.
 
-The fonts are self-hosted: EB Garamond from Google Fonts (`ofl/ebgaramond`, SIL Open Font License 1.1, license in `fonts/OFL.txt`) and Inter from `rsms/inter` (`docs/font-files/InterVariable.woff2`, license in `fonts/Inter-OFL.txt`).
+The fonts are self-hosted: EB Garamond (normal & italic variable faces, `fonts/eb-garamond.ttf` and `fonts/eb-garamond-italic.ttf`) from Google Fonts (`ofl/ebgaramond`, SIL Open Font License 1.1, license in `fonts/OFL.txt`) and Inter (`fonts/inter-variable.woff2`) from `rsms/inter` (`docs/font-files/InterVariable.woff2`, license in `fonts/Inter-OFL.txt`).
 
 - `design/botanical/`, `design/decorations/`, `design/icons/`, `design/brand/` ← corresponding unchanged directories under `szablon/assets/`. See `szablon/BRAND_ASSETS.md` for trademark attribution and pending commercial brand review.
+- Custom locally authored Sumatran/Padang/Minangkabau SVG decorations added in `design/decorations/`: `padang-songket-border.svg`, `rumah-gadang-silhouette.svg`, `sumatra-stamp.svg`, `ukiran-corner.svg`, and `cobek-rempah.svg`.
 
 The December 2026 continuation adds the explicitly requested Timur option (40 PLN) to the shared Bakmie/Nasi Goreng extras. The full dish catalog still matches the template's 52 base items. The unspecified opening-hours value and unrecognized numeric allergen code for Kacang are withheld from the public catalog. The exact final wording of Timur and the rest of the revised menu require the approved updated menu source.

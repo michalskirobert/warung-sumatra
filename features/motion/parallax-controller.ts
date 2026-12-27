@@ -12,17 +12,20 @@ function render() {
   const height = window.innerHeight;
   const updates = Array.from(visible, (layer) => {
     const rect = layer.parent.getBoundingClientRect();
-    const limit = rect.height * 0.065;
-    const distance = Math.max(-limit, Math.min(limit, (height / 2 - rect.top - rect.height / 2) * layer.strength));
+    const limit = Math.min(48, Math.max(18, rect.height * 0.08));
+    const offset = (height / 2 - rect.top - rect.height / 2) * layer.strength;
+    const distance = Math.max(-limit, Math.min(limit, offset));
     return { layer, distance };
   });
   for (const { layer, distance } of updates) {
-    layer.node.style.transform = `translate3d(0, ${distance}px, 0)`;
+    layer.node.style.transform = `translate3d(0, ${distance.toFixed(2)}px, 0)`;
   }
 }
 
 function schedule() {
-  if (preference?.matches && visible.size && !frame) frame = requestAnimationFrame(render);
+  if (preference?.matches && visible.size && !frame) {
+    frame = requestAnimationFrame(render);
+  }
 }
 
 function changePreference() {
@@ -38,8 +41,10 @@ function changePreference() {
 export function registerParallax(node: HTMLDivElement, strength: number) {
   const parent = node.parentElement;
   if (!parent || !("IntersectionObserver" in window)) return;
+
   const layer = { node, parent, strength };
   layers.add(layer);
+
   if (!observer) {
     preference = window.matchMedia("(min-width: 768px) and (prefers-reduced-motion: no-preference)");
     observer = new IntersectionObserver((entries) => {
@@ -51,16 +56,20 @@ export function registerParallax(node: HTMLDivElement, strength: number) {
         }
       }
       schedule();
-    });
+    }, { rootMargin: "120px 0px" });
     preference.addEventListener("change", changePreference);
     window.addEventListener("scroll", schedule, { passive: true });
     window.addEventListener("resize", schedule, { passive: true });
   }
+
   observer.observe(parent);
+
   return () => {
     layers.delete(layer);
     visible.delete(layer);
-    if (![...layers].some((candidate) => candidate.parent === parent)) observer?.unobserve(parent);
+    if (![...layers].some((candidate) => candidate.parent === parent)) {
+      observer?.unobserve(parent);
+    }
     node.style.transform = "";
     if (!layers.size) {
       observer?.disconnect();

@@ -30,10 +30,10 @@ async function request(path, acceptLanguage, cookie) {
 }
 
 const cases = [
-  ["pl-PL,pl;q=0.9", "pl", ["Smak, który", "Wybierz swój", "Dania z charakterem"]],
-  ["en-US,en;q=0.9", "en", ["A taste that", "Choose your", "Dishes with character"]],
-  ["id-ID,id;q=0.9,en;q=0.8", "id", ["Cita rasa yang", "Pilih", "Hidangan penuh karakter"]],
-  ["de-DE,de;q=0.9", "pl", ["Smak, który", "Wybierz swój", "Dania z charakterem"]],
+  ["pl-PL,pl;q=0.9", "pl", ["Smaki", "Wybierz swój", "Dania z charakterem"]],
+  ["en-US,en;q=0.9", "en", ["Flavours of", "Choose your", "Dishes with character"]],
+  ["id-ID,id;q=0.9,en;q=0.8", "id", ["Cita rasa", "Pilih", "Hidangan penuh karakter"]],
+  ["de-DE,de;q=0.9", "pl", ["Smaki", "Wybierz swój", "Dania z charakterem"]],
 ];
 
 try {

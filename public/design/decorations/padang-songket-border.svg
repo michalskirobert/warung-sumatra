@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+  <rect width="1200" height="28" fill="#4f1b20"/>
+  <path d="M0 1.5h1200M0 26.5h1200" stroke="#e5b76a" stroke-width="1.2" opacity=".9"/>
+  <path d="M0 4.5h1200M0 23.5h1200" stroke="#e5b76a" stroke-width=".6" opacity=".45"/>
+  <defs>
+    <g id="songket-unit">
+      <path d="M0 22 15 6 30 22Z" stroke="#e5b76a" stroke-width="1.15" opacity=".72"/>
+      <path d="M7.5 22 15 12.5 22.5 22" stroke="#d9a054" stroke-width=".85" opacity=".55"/>
+      <circle cx="15" cy="18.2" r="1.5" fill="#e5b76a" opacity=".8"/>
+      <path d="M30 14 38 6 46 14 38 22Z" stroke="#e5b76a" stroke-width="1.1" opacity=".85"/>
+      <circle cx="38" cy="14" r="2.2" fill="#e5b76a" opacity=".75"/>
+      <path d="M46 6 61 22 76 6" stroke="#c89249" stroke-width="1" opacity=".55"/>
+      <circle cx="61" cy="10.5" r="1.4" fill="#e5b76a" opacity=".65"/>
+    </g>
+  </defs>
+  <use href="#songket-unit" x="0"/>
+  <use href="#songket-unit" x="76"/>
+  <use href="#songket-unit" x="152"/>
+  <use href="#songket-unit" x="228"/>
+  <use href="#songket-unit" x="304"/>
+  <use href="#songket-unit" x="380"/>
+  <use href="#songket-unit" x="456"/>
+  <use href="#songket-unit" x="668"/>
+  <use href="#songket-unit" x="744"/>
+  <use href="#songket-unit" x="820"/>
+  <use href="#songket-unit" x="896"/>
+  <use href="#songket-unit" x="972"/>
+  <use href="#songket-unit" x="1048"/>
+  <use href="#songket-unit" x="1124"/>
+  <g transform="translate(600 14)">
+    <path d="M-66 0H66" stroke="#e5b76a" stroke-width="1" opacity=".7"/>
+    <path d="M-40 0-32-6-24 0-32 6ZM24 0 32-6 40 0 32 6Z" fill="#e5b76a" opacity=".65"/>
+    <path d="M-16 0 0-11 16 0 0 11Z" fill="#0c241b" stroke="#e5b76a" stroke-width="1.4"/>
+    <path d="M0-7.5 2.4-2.4 7.5 0 2.4 2.4 0 7.5-2.4 2.4-7.5 0-2.4-2.4Z" fill="#e5b76a"/>
+    <circle r="1.6" fill="#4f1b20"/>
+  </g>
+</svg>

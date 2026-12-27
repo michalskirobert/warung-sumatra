@@ -13,7 +13,7 @@ export function observeReveal(element: HTMLElement, callback: RevealCallback) {
         observer?.unobserve(entry.target);
         reveal?.();
       }
-    }, { threshold: 0.02 });
+    }, { threshold: 0, rootMargin: "0px 0px 48px 0px" });
   }
   callbacks.set(element, callback);
   observer.observe(element);
